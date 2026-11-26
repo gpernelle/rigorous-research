@@ -34,9 +34,6 @@ npx skills add gpernelle/rigorous-research -g
 # Install globally into ~/.agents/skills/rigorous-research and symlink detected harnesses
 npx rigorous-research install
 
-# Or directly from GitHub before/without npm:
-npx github:gpernelle/rigorous-research install
-
 # Install into a specific project or harness set
 npx rigorous-research install --project
 npx rigorous-research install --agents claude,codex,gemini
@@ -44,6 +41,8 @@ npx rigorous-research install --agents claude,codex,gemini
 # Audit any experiment bundle (zero dependencies, Python 3.9+)
 npx rigorous-research audit ./path/to/experiment_dir --json
 ```
+
+*(Or from source without npm: `git clone https://github.com/gpernelle/rigorous-research && node rigorous-research/bin/cli.mjs install`.)*
 
 ---
 
