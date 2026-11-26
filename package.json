@@ -1,0 +1,46 @@
+{
+  "name": "rigorous-research",
+  "version": "1.0.0",
+  "description": "Anti-sandbagging Agent Skill and bundle auditor for rigorous computational science, ML, and numerical modeling across Claude Code, Codex, Gemini/Antigravity, and Cursor.",
+  "license": "MIT",
+  "author": "Guillaume Pernelle",
+  "type": "module",
+  "bin": {
+    "rigorous-research": "./bin/cli.mjs"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "bin/",
+    "reference/",
+    "scripts/"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "gemini",
+    "antigravity",
+    "computational-science",
+    "machine-learning",
+    "reproducibility",
+    "scientific-computing",
+    "anti-sandbagging"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gpernelle/rigorous-research.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gpernelle/rigorous-research/issues"
+  },
+  "homepage": "https://github.com/gpernelle/rigorous-research#readme",
+  "scripts": {
+    "test": "python3 tests/test_cli_and_audit.py"
+  }
+}
